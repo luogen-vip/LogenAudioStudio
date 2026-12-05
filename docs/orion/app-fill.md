@@ -26,7 +26,7 @@
 
 | 页面中文 | 对应英文 | 填写内容 |
 |---|---|---|
-| 简介 | Description | `Android audio editing studio for waveform selection, gain, EQ, reverb, pitch shifting, trimming, dual-track mixing and real MP3/WAV export.` |
+| 简介 | Description | `Android audio editing studio with waveform selection, gain, EQ, reverb, pitch shifting, tempo control, trimming, dual-track mixing, stem separation and MP3/WAV export.` |
 | 图标链接 | Icon URL | `https://raw.githubusercontent.com/luogen-vip/LogenAudioStudio/main/assets/icons/icon-512.png` |
 
 ## 4. 发布（Release）
@@ -38,7 +38,12 @@
 
 ## 5. 截图链接（Screenshots）
 
-暂未准备截图；等收到真机截图后再补到 `assets/screenshots/` 并填入这里。
+| 顺序 | 用途 | 链接 |
+|---|---|---|
+| 1 | 工程首页 / 音频导入 | `https://raw.githubusercontent.com/luogen-vip/LogenAudioStudio/main/assets/screenshots/1-home.webp` |
+| 2 | 波形编辑 / 区间增益 | `https://raw.githubusercontent.com/luogen-vip/LogenAudioStudio/main/assets/screenshots/2-editor.webp` |
+| 3 | 整轨调音参数 | `https://raw.githubusercontent.com/luogen-vip/LogenAudioStudio/main/assets/screenshots/3-processing.webp` |
+| 4 | 导出音频格式选项 | `https://raw.githubusercontent.com/luogen-vip/LogenAudioStudio/main/assets/screenshots/4-export.webp` |
 
 ## 提交动作
 

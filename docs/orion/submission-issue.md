@@ -3,7 +3,7 @@
 **状态：** 待通过 Orion Store App 内表单提交。
 
 - App 内填写表：`docs/orion/app-fill.md`
-- 截图：待用户后续补充真机截图。
+- 截图：4 张真机截图已上传到 `assets/screenshots/`。
 
 ### App Submission Request（目标 JSON）
 
@@ -12,7 +12,7 @@
   {
     "name": "罗根音频工作室",
     "id": "logen-audio-studio",
-    "description": "Android audio editing studio for waveform selection, gain, EQ, reverb, pitch shifting, trimming, dual-track mixing and real MP3/WAV export.",
+    "description": "Android audio editing studio with waveform selection, gain, EQ, reverb, pitch shifting, tempo control, trimming, dual-track mixing, stem separation and MP3/WAV export.",
     "icon": "https://raw.githubusercontent.com/luogen-vip/LogenAudioStudio/main/assets/icons/icon-512.png",
     "repoUrl": "https://github.com/luogen-vip/LogenAudioStudio",
     "githubRepo": "luogen-vip/LogenAudioStudio",
@@ -24,7 +24,12 @@
     "category": "Media",
     "author": "luogen-vip",
     "downloadUrl": "",
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/luogen-vip/LogenAudioStudio/main/assets/screenshots/1-home.webp",
+      "https://raw.githubusercontent.com/luogen-vip/LogenAudioStudio/main/assets/screenshots/2-editor.webp",
+      "https://raw.githubusercontent.com/luogen-vip/LogenAudioStudio/main/assets/screenshots/3-processing.webp",
+      "https://raw.githubusercontent.com/luogen-vip/LogenAudioStudio/main/assets/screenshots/4-export.webp"
+    ],
     "platform": "Android"
   }
 ]
