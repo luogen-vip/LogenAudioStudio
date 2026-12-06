@@ -1,1 +1,1 @@
-Pending: submit through the Orion Store app and paste the new issue link here.
+https://github.com/RookieEnough/Orion-Data/issues/4089
