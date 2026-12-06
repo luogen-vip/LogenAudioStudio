@@ -19,7 +19,7 @@
     "gitlabRepo": "",
     "gitlabDomain": "",
     "codebergRepo": "",
-    "releaseKeyword": "LogenAudioStudio",
+    "releaseKeyword": "apk",
     "packageName": "com.luogen.audiostudio",
     "category": "Media",
     "author": "luogen-vip",
